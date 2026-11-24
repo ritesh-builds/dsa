@@ -1,0 +1,126 @@
+328. Odd Even Linked List
+24. Swap Nodes in Pairs
+206. Reverse Linked List
+2130. Maximum Twin Sum of a Linked List
+725. Split Linked List in Parts
+1047. Remove All Adjacent Duplicates In String
+85. Maximal Rectangle
+257. Binary Tree Paths
+632. Smallest Range Covering Elements from K Lists
+1207. Unique Number of Occurrences
+3731. Find Missing Elements
+https://leetcode.com/problems/majority-frequency-characters/description/
+https://leetcode.com/problems/count-pairs-of-similar-strings/
+https://leetcode.com/problems/count-pairs-of-similar-strings/description/
+https://www.geeksforgeeks.org/problems/minimum-cost-path3833/1
+
+DSA fundamentals
+       ↓
+Patterns / concepts
+       ↓
+Easy problems
+       ↓
+Medium problems
+       ↓
+Timed practice
+       ↓
+OA / Coding Round
+       ↓
+Technical Interview
+
+
+
+Problem statement
+       ↓
+Understand examples
+       ↓
+Brute force
+       ↓
+Brute force complexity
+       ↓
+Find optimization
+       ↓
+Identify DSA pattern
+       ↓
+Write code
+       ↓
+Dry run
+       ↓
+Time + Space Complexity
+
+
+
+Arrays
+├── Traversal
+├── Hashing
+├── Two Pointer
+├── Sliding Window
+├── Prefix Sum
+├── Binary Search
+└── Sorting
+
+
+
+# Phase 1
+
+Arrays + Strings + Hashing
+
+~30–40 questions
+
+# Phase 2
+
+Two Pointer + Sliding Window + Binary Search
+
+~25–30 questions
+
+# Phase 3
+
+Linked List + Stack + Queue
+
+~25 questions
+
+# Phase 4
+
+Trees + Heap
+
+~25–30 questions
+
+# Phase 5
+
+Graphs + Greedy + DP
+
+~30–40 questions
+
+Aur har question ke baad ye 4 cheezein likh:
+
+1. Approach
+2. Why this approach?
+3. Time Complexity
+4. Space Complexity
+Sabse important:
+
+Random 200 questions mat utha lena.
+
+Interview-oriented questions kar:
+
+Easy → Medium, aur same pattern ke multiple questions.
+
+Example:
+
+Two Pointer
+   ↓
+Two Sum (sorted)
+   ↓
+3Sum
+   ↓
+Container With Most Water
+   ↓
+Trapping Rain Water
+
+Isse pattern recognition develop hogi.
+
+Aur tere original question ka direct answer:
+
+Nahi, development mein time lagana automatically time waste nahi tha. Lekin ab job priority hai toh DSA questions ko priority deni padegi. Jo topics tu list kar raha hai, unko dobara theory se start karne ki zarurat nahi—ab questions solve kar.
+
+Agar tu chahe toh main abhi se tujhe actual company-style questions dunga, ek-ek karke, aur interviewer ki tarah sirf problem statement dunga. Tu approach/code karega, main evaluate karunga. 🔥
