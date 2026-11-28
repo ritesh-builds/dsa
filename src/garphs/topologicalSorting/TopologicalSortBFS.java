@@ -14,8 +14,8 @@ public class TopologicalSortBFS {
         int[] indegree = new int[n];
 
         for (int i = 0; i < n; i++) {
-            for (int neigh : adj[i]) {
-                indegree[neigh]++;
+            for (int ele : adj[i]) {
+                indegree[ele]++;
             }
         }
 
@@ -24,7 +24,7 @@ public class TopologicalSortBFS {
 
         for (int i = 0; i < n; i++) {
             if (indegree[i] == 0) {
-                q.offer(i);
+                q.add(i);
             }
         }
 
@@ -33,15 +33,15 @@ public class TopologicalSortBFS {
 
         while (!q.isEmpty()) {
 
-            int node = q.poll();
-            ans.add(node);
+            int start = q.remove();
+            ans.add(start);
 
-            for (int neigh : adj[node]) {
+            for (int ele : adj[start]) {
 
-                indegree[neigh]--;
+                indegree[ele]--;
 
-                if (indegree[neigh] == 0) {
-                    q.offer(neigh);
+                if (indegree[ele] == 0) {
+                    q.add(ele);
                 }
             }
         }
