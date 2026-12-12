@@ -32,36 +32,36 @@ public class Demo6 {
     }
 }
 
-class Box {
-    volatile Integer item;
-    volatile boolean flag = false;
-
-    synchronized void producer(int value){
-        while (flag == true) {
-            // do nothing
-            try {
-                wait();
-            } catch (InterruptedException e) {
-                
-            }
-        }
-        item = value;
-        flag = true;
-        System.out.println("Producer produces "+item);
-        notify();
-    }
-
-    synchronized void consumer(){
-        while (flag == false) {
-            // do nothing 
-            try {
-                wait();
-            } catch (InterruptedException e) {
-            }
-        }
-        System.out.println("Consumer consumes "+item);
-        item = null;
-        flag = false;
-        notify();
-    }
-}
+//class Box {
+//    volatile Integer item;
+//    volatile boolean flag = false;
+//
+//    synchronized void producer(int value){
+//        while (flag == true) {
+//            // do nothing
+//            try {
+//                wait();
+//            } catch (InterruptedException e) {
+//
+//            }
+//        }
+//        item = value;
+//        flag = true;
+//        System.out.println("Producer produces "+item);
+//        notify();
+//    }
+//
+//    synchronized void consumer(){
+//        while (flag == false) {
+//            // do nothing
+//            try {
+//                wait();
+//            } catch (InterruptedException e) {
+//            }
+//        }
+//        System.out.println("Consumer consumes "+item);
+//        item = null;
+//        flag = false;
+//        notify();
+//    }
+//}
