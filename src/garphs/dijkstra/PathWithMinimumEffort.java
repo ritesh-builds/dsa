@@ -5,7 +5,7 @@ import java.util.PriorityQueue;
 
 public class PathWithMinimumEffort {
 
-    class Triplet implements Comparable<Triplet> {
+    private class Triplet implements Comparable<Triplet> {
         int row;
         int col;
         int effort;
